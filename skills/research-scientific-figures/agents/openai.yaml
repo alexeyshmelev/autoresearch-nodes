@@ -1,0 +1,4 @@
+interface:
+  display_name: "Scientific Research Figures"
+  short_description: "Make method and result figures readable at a glance"
+  default_prompt: "Use $research-scientific-figures to visualize the method with a continuous, verifiable flow."

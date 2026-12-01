@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="540" viewBox="0 0 960 540">
+  <rect width="960" height="540" rx="18" fill="#FAF8F2"/>
+  <text x="46" y="63" font-family="Georgia,serif" font-size="29" fill="#39352E">One question, two evaluation conditions</text>
+  <text x="46" y="94" font-family="Arial,sans-serif" font-size="14" fill="#92877C">Simulated study design · fixed training budget and three seeds</text>
+  <rect x="46" y="146" width="260" height="258" rx="15" fill="#EDE8DE"/>
+  <text x="68" y="184" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.4" fill="#8E7D6A">TRAINING</text>
+  <text x="68" y="221" font-family="Georgia,serif" font-size="25" fill="#463C32">1,200 images</text>
+  <text x="68" y="250" font-family="Arial,sans-serif" font-size="14" fill="#8B7C6C">12 classes · groups A, B, C</text>
+  <rect x="68" y="283" width="59" height="77" rx="8" fill="#CCBCA4"/><rect x="140" y="283" width="59" height="77" rx="8" fill="#AAB59A"/><rect x="212" y="283" width="59" height="77" rx="8" fill="#C89E8A"/>
+  <text x="97" y="328" font-family="Arial,sans-serif" text-anchor="middle" font-size="17" fill="#FFFCF5">A</text><text x="169" y="328" font-family="Arial,sans-serif" text-anchor="middle" font-size="17" fill="#FFFCF5">B</text><text x="241" y="328" font-family="Arial,sans-serif" text-anchor="middle" font-size="17" fill="#FFFCF5">C</text>
+  <path d="M306 275h62q22 0 22-22v-29q0-20 22-20h39M390 275v76q0 20 22 20h39" fill="none" stroke="#C7BCA9" stroke-width="3"/>
+  <path d="m444 198 8 6-8 6M444 365l8 6-8 6" fill="none" stroke="#C7BCA9" stroke-width="3"/>
+  <rect x="468" y="146" width="446" height="128" rx="15" fill="#E8EDDF"/>
+  <text x="494" y="180" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.2" fill="#7C8A68">FIXED VALIDATION SPLIT</text>
+  <text x="494" y="217" font-family="Georgia,serif" font-size="25" fill="#46503C">79.4% → 81.8%</text>
+  <text x="494" y="245" font-family="Arial,sans-serif" font-size="13" fill="#839074">Simulated three-seed mean · +2.4 percentage points</text>
+  <rect x="468" y="302" width="446" height="128" rx="15" fill="#F1E3D9"/>
+  <text x="494" y="336" font-family="Arial,sans-serif" font-size="12" letter-spacing="1.2" fill="#A07962">UNSEEN ACQUISITION GROUP</text>
+  <text x="494" y="373" font-family="Georgia,serif" font-size="25" fill="#6E5141">Does the improvement transfer?</text>
+  <text x="494" y="401" font-family="Arial,sans-serif" font-size="13" fill="#A0806D">Group D · evaluation in progress</text>
+  <text x="46" y="492" font-family="Arial,sans-serif" font-size="13" fill="#9B9081">Illustrative evidence for exploring the dashboard. Values are simulated.</text>
+</svg>

@@ -1,0 +1,14 @@
+# Local runtime, research work, and project instances
+/local/
+/exploratory/
+.autoresearch/
+.autoresearch-setup-*/
+
+# Local configuration and caches
+.env
+.env.*
+!.env.example
+.DS_Store
+__pycache__/
+*.py[cod]
+.venv/

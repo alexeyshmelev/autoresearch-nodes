@@ -1,0 +1,35 @@
+{
+  "purpose": "Observe and resolve an intentionally small optimizer-iteration budget using a saved checkpoint.",
+  "seed": 7,
+  "initial_checkpoint": "checkpoints/initial-two-iterations.npz",
+  "continued_checkpoint": "checkpoints/continued-from-initial.npz",
+  "initial": {
+    "accuracy": 0.9166666666666666,
+    "log_loss": 0.4684086488776965,
+    "correct": 330,
+    "examples": 360,
+    "started_at": "2026-11-06T13:27:10.639+00:00",
+    "finished_at": "2026-11-06T13:27:10.640+00:00",
+    "fit_seconds": 0.000882,
+    "optimizer_iterations": 2,
+    "warnings": [
+      "lbfgs failed to converge after 2 iteration(s) (status=1):\nSTOP: TOTAL NO. OF ITERATIONS REACHED LIMIT\n\nIncrease the number of iterations to improve the convergence (max_iter=2).\nYou might also want to scale the data as shown in:\n    https://scikit-learn.org/stable/modules/preprocessing.html\nPlease also refer to the documentation for alternative solver options:\n    https://scikit-learn.org/stable/modules/linear_model.html#logistic-regression"
+    ],
+    "max_iter": 2
+  },
+  "continued": {
+    "accuracy": 0.9527777777777777,
+    "log_loss": 0.1462913572022342,
+    "correct": 343,
+    "examples": 360,
+    "started_at": "2026-11-06T13:27:10.641+00:00",
+    "finished_at": "2026-11-06T13:27:10.651+00:00",
+    "fit_seconds": 0.009449,
+    "optimizer_iterations": 60,
+    "warnings": [],
+    "max_iter": 500
+  },
+  "initial_checkpoint_sha256": "13c6eff5aed7ab947061cea14b2b5ae32d896e335189c9770a12d4bf9cc9a968",
+  "continued_checkpoint_sha256": "8d11885afe735c09d8c8e6cb8a3d2b9622739b8f0b6264aadf70b4c8b70f7738",
+  "observed_at": "2026-11-06T13:27:10.652+00:00"
+}

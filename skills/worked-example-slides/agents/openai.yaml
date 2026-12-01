@@ -1,0 +1,14 @@
+interface:
+  display_name: Worked Example Slides
+  short_description: Teach a process visually, one concrete step per slide
+  default_prompt: Use $worked-example-slides to build a presentation that follows
+    one concrete example from the original input to the final result.
+  icon_small: assets/icon.svg
+  icon_large: assets/icon.svg
+policy:
+  products:
+  - chatgpt
+  - codex
+  - api
+  - atlas
+  allow_implicit_invocation: true

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Autoresearch"
+  short_description: "Coordinate independent research with clear evidence"
+  default_prompt: "Use $autoresearch to pursue this research question within my stated scope and resources."

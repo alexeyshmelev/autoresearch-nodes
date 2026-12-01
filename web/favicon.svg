@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
+  <title>Autoresearch</title>
+  <rect x="2" y="2" width="60" height="60" rx="18" fill="#b9674d"/>
+  <g fill="none" stroke="#fff8ee" stroke-width="3.8" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M31 48V16L11 48M19 35h12"/>
+    <path d="M31 16h9c14 0 14 19 0 19h-9m9 0 13 13"/>
+  </g>
+</svg>

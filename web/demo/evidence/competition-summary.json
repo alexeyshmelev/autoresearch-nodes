@@ -1,0 +1,39 @@
+{
+  "run_count": 24,
+  "baseline": {
+    "run_id": "knn-k5-uniform-p2",
+    "neighbors": 5,
+    "weights": "uniform",
+    "distance_power": 2,
+    "validation_accuracy": 0.9666666666666667,
+    "correct": 348,
+    "examples": 360,
+    "fit_seconds": 0.000173,
+    "prediction_seconds": 0.00126,
+    "started_at": "2026-11-06T13:27:10.690+00:00",
+    "finished_at": "2026-11-06T13:27:10.692+00:00",
+    "baseline_accuracy": 0.9666666666666667,
+    "delta_percentage_points": 0.0
+  },
+  "best_validation": {
+    "run_id": "knn-k5-distance-p1",
+    "neighbors": 5,
+    "weights": "distance",
+    "distance_power": 1,
+    "validation_accuracy": 0.9722222222222222,
+    "correct": 350,
+    "examples": 360,
+    "fit_seconds": 0.000168,
+    "prediction_seconds": 0.006217,
+    "started_at": "2026-11-06T13:27:10.692+00:00",
+    "finished_at": "2026-11-06T13:27:10.698+00:00",
+    "baseline_accuracy": 0.9666666666666667,
+    "delta_percentage_points": 0.5555555555555536
+  },
+  "validation_seed": 7,
+  "training_examples": 1077,
+  "validation_examples": 360,
+  "selection_rule": "Highest validation accuracy, then fewer neighbors, then lexical weights and distance power",
+  "scope": "Local validation comparison on a fixed development split. The test holdout is unused in this KNN grid.",
+  "observed_at": "2026-11-06T13:27:10.751+00:00"
+}

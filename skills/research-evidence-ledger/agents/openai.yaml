@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Evidence Ledger"
+  short_description: "Keep results, decisions and recovery evidence clear"
+  default_prompt: "Use $research-evidence-ledger to record current results, unresolved work and durable evidence."

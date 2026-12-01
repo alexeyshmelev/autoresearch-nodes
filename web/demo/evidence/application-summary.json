@@ -1,0 +1,40 @@
+{
+  "sequential_edits": 200,
+  "concurrent_edits": 80,
+  "concurrent_workers": 4,
+  "comments_reopened": 280,
+  "distinct_comments_reopened": 280,
+  "sequential_latency_ms": {
+    "mean": 0.9539351845160127,
+    "p50": 0.9372499771416187,
+    "p95": 1.2923792470246553,
+    "max": 1.542709767818451
+  },
+  "concurrent_latency_ms": {
+    "mean": 4.374204715713859,
+    "p50": 1.0469169355928898,
+    "p95": 23.713743267580867,
+    "max": 97.9972081258893
+  },
+  "source_sha256": {
+    "__init__.py": "ba7c2ab7087a9e1ad124df233f8246d50fba5653e8c3cb60d1dff0a199280554",
+    "store.py": "f9d071cbd9b57016399b73718c0c95c1ab0e8cb17f153a7957ae0a635deff4e7",
+    "fields.py": "2a2b9f33081f5e324eedbc97d811c947fa076e0ffe56f953e8bc52bbf46193e6"
+  },
+  "runtime_path": "/Users/alex/Desktop/autoresearch/local/revision3/evidence/application-runtime",
+  "database_bytes": 266240,
+  "observed_at": "2026-11-06T13:27:11.548+00:00",
+  "conflict_recovery": {
+    "conflict": {
+      "http_status": 409,
+      "message": "This item changed while you were editing it",
+      "recorded_at": "2026-11-06T13:27:11.550+00:00",
+      "started_at": "2026-11-06T13:27:11.550+00:00"
+    },
+    "repair_started_at": "2026-11-06T13:27:11.551+00:00",
+    "resolved_at": "2026-11-06T13:27:11.554+00:00",
+    "supervisor_comment_preserved": true,
+    "final_title": "Reconciled agent title"
+  },
+  "scope": "In-process Store operations on this Mac, including SQLite commit and graph response assembly. Browser and HTTP timings are outside this measurement."
+}

@@ -1,0 +1,21 @@
+{
+  "name": "scikit-learn optical handwritten digits",
+  "loader": "sklearn.datasets.load_digits",
+  "source_url": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+  "original_source_url": "https://archive.ics.uci.edu/dataset/80/optical+recognition+of+handwritten+digits",
+  "examples": 1797,
+  "classes": 10,
+  "image_shape": [
+    8,
+    8
+  ],
+  "features": 64,
+  "development_examples": 1437,
+  "test_examples": 360,
+  "training_examples_per_seed": 1077,
+  "validation_examples_per_seed": 360,
+  "duplicate_feature_rows": 0,
+  "dataset_sha256": "ee8c53ba68b5a6bba5b8c3f49ca4343f7a88a9c5ce63ffaed99b9bacd6b27d3a",
+  "split_sha256": "43a0523127ddff2a30cbcd86e7fb9f279d3222477c68edcd61ea7dd6a33d9de0",
+  "observed_at": "2026-11-06T13:27:09.239+00:00"
+}

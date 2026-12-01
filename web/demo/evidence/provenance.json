@@ -1,0 +1,31 @@
+{
+  "started_at": "2026-11-06T13:27:09.192+00:00",
+  "finished_at": "2026-11-06T13:27:11.834+00:00",
+  "wall_seconds": 2.6425562920048833,
+  "command": "/Users/alex/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /Users/alex/Desktop/autoresearch/local/revision3/compute_evidence.py",
+  "script_sha256": "97ddd03a359afd4f2f31a99d31306df87124f4b42e13633d14495cd8bc0bb706",
+  "script_path": "/Users/alex/Desktop/autoresearch/local/revision3/compute_evidence.py",
+  "script_snapshot": "inputs/compute_evidence.py",
+  "reproduce_command": "/Users/alex/.cache/codex-runtimes/codex-primary-runtime/dependencies/python/bin/python3 -B /Users/alex/Desktop/autoresearch/local/revision3/compute_evidence.py --output-dir /Users/alex/Desktop/autoresearch/local/revision3/reproduced-evidence",
+  "dataset_reference": "https://scikit-learn.org/stable/modules/generated/sklearn.datasets.load_digits.html",
+  "pca_reference": "https://scikit-learn.org/stable/modules/generated/sklearn.decomposition.PCA.html",
+  "classifier_reference": "https://scikit-learn.org/stable/modules/generated/sklearn.linear_model.LogisticRegression.html",
+  "knn_reference": "https://scikit-learn.org/stable/modules/generated/sklearn.neighbors.KNeighborsClassifier.html",
+  "environment": {
+    "observed_at": "2026-11-06T13:27:11.615+00:00",
+    "platform": "macOS-26.4.1-arm64-arm-64bit",
+    "machine": "arm64",
+    "python": "3.12.14",
+    "cpu_logical": 10,
+    "cpu_percent": 5.0,
+    "memory_used_gb": 12.6026611328125,
+    "memory_total_gb": 32.0,
+    "generator_rss_mb": 305.34375,
+    "numpy": "2.5.4",
+    "scipy": "1.18.1",
+    "sklearn": "1.9.1",
+    "matplotlib": "3.11.2",
+    "psutil": "7.2.2",
+    "numerical_workers": 1
+  }
+}

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Hypothesis Loop"
+  short_description: "Turn grounded ideas into decisive experiments"
+  default_prompt: "Use $research-hypothesis-loop to develop and test an improvement without repeating exhausted ideas."

@@ -1,0 +1,50 @@
+{
+  "question": "How much can PCA reduce the input dimension while retaining digit-recognition accuracy?",
+  "run_count": 100,
+  "baseline_run_count": 4,
+  "selection_rule": "Highest mean validation accuracy, then fewer components, then smaller C",
+  "mean_raw_baseline_accuracy": 0.9590277777777778,
+  "selected_configuration": {
+    "components": 48,
+    "C": 1.0,
+    "mean_accuracy": 0.9590277777777778,
+    "std_accuracy": 0.001388888888888884,
+    "min_accuracy": 0.9583333333333334,
+    "max_accuracy": 0.9611111111111111,
+    "mean_delta_percentage_points": 2.7755575615628914e-15,
+    "seeds": 4
+  },
+  "holdout": {
+    "selected": {
+      "accuracy": 0.9833333333333333,
+      "log_loss": 0.08977323819481794,
+      "correct": 354,
+      "examples": 360
+    },
+    "raw_baseline": {
+      "accuracy": 0.9833333333333333,
+      "log_loss": 0.08726920398100707,
+      "correct": 354,
+      "examples": 360
+    },
+    "selected_checkpoint": "checkpoints/selected-pca-holdout.npz",
+    "raw_checkpoint": "checkpoints/raw-baseline-holdout.npz",
+    "selected_fit": {
+      "started_at": "2026-11-06T13:27:10.612+00:00",
+      "finished_at": "2026-11-06T13:27:10.621+00:00",
+      "fit_seconds": 0.009299,
+      "optimizer_iterations": 56,
+      "warnings": []
+    },
+    "raw_fit": {
+      "started_at": "2026-11-06T13:27:10.623+00:00",
+      "finished_at": "2026-11-06T13:27:10.634+00:00",
+      "fit_seconds": 0.011267,
+      "optimizer_iterations": 61,
+      "warnings": []
+    }
+  },
+  "checkpoint_prediction_matches": 100,
+  "limitation": "One small bundled dataset, four matched development splits, and one held-out test split.",
+  "observed_at": "2026-11-06T13:27:10.636+00:00"
+}

@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#f6f4ee">
+  <title>Autoresearch</title>
+  <link id="workspace-favicon" rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/styles.css">
+  <script type="module" src="/app.js"></script>
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/" aria-label="Autoresearch home"><span class="brand-mark" aria-hidden="true"></span><span>autoresearch</span></a>
+    <div class="header-divider"></div>
+    <div class="header-project">
+      <button id="project-switcher" class="project-switcher" aria-haspopup="menu" aria-expanded="false"><span id="project-label">Your workspace</span><span data-icon="chevron-down"></span><span id="demo-badge" class="demo-badge" hidden>DEMO</span></button>
+      <p id="workspace-description">Loading your workspace…</p>
+    </div>
+    <div class="header-spacer"></div>
+    <button id="search-button" class="search-button" title="Search this workspace (⌘K)"><span data-icon="search"></span><span>Search</span></button>
+    <button id="skills-button" class="header-text-button" title="Browse the research skill library"><span data-icon="reference"></span><span>Skills</span></button>
+    <a id="export-button" class="header-text-button" href="#" download title="Export this workspace as a local ZIP"><span data-icon="download"></span><span>Export</span></a>
+    <button id="import-button" class="header-text-button" title="Import a workspace ZIP"><span data-icon="upload"></span><span>Import</span></button>
+    <button id="inbox-button" class="icon-button" title="Inbox" aria-label="Inbox"><span data-icon="message"></span></button>
+    <button id="questions-button" class="icon-button" title="Questions for you" aria-label="Questions for you"><span data-icon="help"></span><span id="question-count" class="header-count" aria-live="polite" hidden>0</span></button>
+    <button id="activity-button" class="icon-button" title="Activity" aria-label="Open activity"><span data-icon="activity"></span></button>
+    <button id="settings-button" class="icon-button" title="Workspace settings" aria-label="Open settings"><span data-icon="settings"></span></button>
+  </header>
+
+  <main id="workspace" class="workspace">
+    <div id="canvas" class="canvas" tabindex="0" aria-label="Research graph. Drag empty space to pan. Right-click or double-click to contribute. Drag from any card edge to connect.">
+      <div id="canvas-grid" class="canvas-grid" aria-hidden="true"></div>
+      <canvas id="map-layer" class="map-layer" aria-hidden="true" hidden></canvas>
+      <div id="world" class="world">
+        <div id="groups-layer" class="groups-layer"></div>
+        <svg id="edges-layer" class="edges-layer" preserveAspectRatio="none" aria-label="Connections between cards">
+          <g id="edges"></g><g id="edge-arrows" aria-hidden="true" pointer-events="none"></g><path id="connection-preview" class="connection-preview" hidden></path>
+        </svg>
+        <div id="nodes-layer" class="nodes-layer"></div>
+        <svg id="edge-controls-layer" class="edge-controls-layer" preserveAspectRatio="none" aria-label="Connection endpoint controls"><g id="edge-controls"></g></svg>
+      </div>
+      <div id="canvas-empty" class="canvas-empty" hidden><span data-icon="note"></span><h2>Start with an idea.</h2><p>Double-click to add a card, or drop a file here.</p><button class="button primary" data-action="add-note"><span data-icon="plus"></span>Add a card</button></div>
+    </div>
+    <div id="canvas-drop-hint" class="canvas-drop-hint" hidden><span data-icon="upload"></span><strong>Add to this project</strong><span>Files are saved on this Mac.</span></div>
+    <div id="connection-banner" class="connection-banner" hidden><span data-icon="link"></span><span id="connection-instruction">Choose a target card or drag to its edge</span><button id="cancel-connection" class="icon-button" aria-label="Cancel connection"><span data-icon="x"></span></button></div>
+    <div id="canvas-scope" class="canvas-scope" hidden><span>Focused canvas</span><button class="text-tool" data-action="search-canvas">Find a card</button></div>
+    <aside id="drawer" class="drawer" aria-label="Workspace details" hidden></aside>
+  </main>
+
+  <footer id="resource-strip" class="app-footer">
+    <div class="footer-controls">
+      <button id="home-button" class="icon-button" title="Home" aria-label="Home"><span data-icon="home"></span></button>
+      <button id="fit-button" class="icon-button" title="Fit all cards (F)" aria-label="Fit all cards"><span data-icon="maximize"></span></button>
+      <span class="tool-separator"></span>
+      <button id="zoom-out" class="icon-button" title="Zoom out" aria-label="Zoom out"><span data-icon="minus"></span></button>
+      <button id="zoom-label" class="zoom-label" title="Reset zoom">100%</button>
+      <button id="zoom-in" class="icon-button" title="Zoom in" aria-label="Zoom in"><span data-icon="plus"></span></button>
+      <span class="tool-separator"></span>
+      <button id="current-work" class="text-tool" title="Jump to the most recent research activity"><span class="live-dot"></span><span>Last active</span></button>
+      <button id="folders-button" class="icon-button" title="Browse folders" aria-label="Browse folders"><span data-icon="folder"></span></button>
+      <button id="recent-button" class="icon-button" title="Recently visited cards" aria-label="Recently visited cards"><span data-icon="history"></span></button>
+      <button id="help-button" class="icon-button" title="Shortcuts" aria-label="Shortcuts"><span data-icon="keyboard"></span></button>
+    </div>
+    <div class="footer-resources">
+      <button id="resource-toggle" class="resource-label" title="Search compute resources"><span data-icon="server"></span><span>Resources</span><span id="resource-count" class="count-badge">0</span></button>
+      <div id="resource-tiles" class="resource-tiles"></div>
+    </div>
+    <div id="demo-controls" class="demo-controls" hidden><button id="demo-step" class="text-tool" title="Advance simulated demo progress"><span data-icon="play"></span><span>Advance demo</span></button><button id="demo-reset" class="icon-button" title="Reset this demo" aria-label="Reset this demo"><span data-icon="rotate"></span></button></div>
+    <span id="last-update" class="footer-update" title="Latest agent observation">Local</span>
+    <button id="local-usage" class="local-usage" title="This computer and project disk usage"><span data-icon="cpu"></span><span id="local-usage-values">Measuring…</span></button>
+  </footer>
+  <div id="popover" class="popover" hidden></div>
+  <div id="connection-tooltip" class="connection-tooltip" role="tooltip" hidden></div>
+  <div id="toast" class="toast" role="status" aria-live="polite" hidden></div>
+  <input id="file-input" type="file" multiple hidden>
+  <input id="import-input" type="file" accept=".zip,application/zip" hidden>
+  <dialog id="modal" class="modal"></dialog>
+</body>
+</html>

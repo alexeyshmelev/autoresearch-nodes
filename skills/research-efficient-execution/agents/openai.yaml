@@ -1,0 +1,4 @@
+interface:
+  display_name: "Efficient Research Execution"
+  short_description: "Remove measured bottlenecks without changing meaning"
+  default_prompt: "Use $research-efficient-execution to optimize this workload and verify scientific equivalence."

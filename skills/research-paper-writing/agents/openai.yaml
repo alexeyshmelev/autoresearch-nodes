@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Paper Writing"
+  short_description: "Write a scientific argument grounded in results"
+  default_prompt: "Use $research-paper-writing to turn the evidence into a clear manuscript with appropriately scoped claims."

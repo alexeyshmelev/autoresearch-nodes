@@ -1,0 +1,31 @@
+# Worked Example Slides
+
+Build for a reader clicking through alone. At the difficult step, they should be able to point to the inputs, do the operation themselves, and predict what will appear on the next slide. Put the crucial evidence on the slide; a narrator or speaker notes should not be needed to bridge a missing step. Use the available presentation authoring workflow for file creation and delivery. Honor the requested format, template, scope and slide limit.
+
+## Plan the explanation before drawing
+
+- Start with the problem: who needs what output, what inputs they have, and a small case where the obvious approach fails. Show the actual ambiguity, not a teaser for the proposed solution. Skip background the audience already knows.
+- If surveying alternatives, move from the problem to established approaches, then to the proposal. Number genuinely different **complete** options. Label a prerequisite as a step and an optional improvement as an experiment. For a simple explanation, go directly from problem to mechanism. Add short section dividers only where a change of subject needs one.
+- Choose the smallest example that still has the hard decision: two plausible answers, a boundary value, a missing input, or two histories that look identical at first. Give the objects stable names and work out the entire trace once. Reuse it when comparing methods. Change one thing when showing a counterexample; label that change.
+- Before making slides, draft the hard transitions using [the storyboard and worked examples](storyboard.md). Prepare one base scene, duplicate it, and edit only what changes. Budget slides by how much reasoning a new reader must supply, not by giving every stage the same space.
+
+## Turn each hard step into a visible operation
+
+1. **Name the object before using it.** Give its origin and meaning. For a number, distinguish a measurement, assumption, parameter, intermediate or result. For a table or tensor, label each axis, shape, index convention, units and value type where they matter. Distinguish a position, a feature vector, a raw score, a probability and a selected object. Do not introduce notation the next operation does not need.
+2. **Draw the input and transform it.** For a slice, outline the selected cells and copy them below. For a reduction, mark the contributing cells and show the arithmetic for one output. For concatenation, keep the input colors as the pieces join. For a branch, show the actual choices and which rule admits each. For an organizational process, show the person, document or decision changing hands. Replace “the model scores it” or “the team processes it” with the concrete act that produces the output.
+3. **Keep the reader oriented.** Keep coordinates, axes, scales, colors and labels fixed across adjacent frames. Highlight the changed element; fade the rest without making it unreadable. Mark decisions with a word or symbol as well as color. Label whether a rejected item is impossible, merely unobserved, or below a chosen threshold. Bring back a small locator diagram after a long detour, not on every slide.
+4. **Show where numbers come from.** Give inputs and one fully substituted calculation before a general formula. Distinguish supplied values from calculated ones. For a path or cumulative score, carry the running value through each step; specify whether alternatives are summed, maximized, normalized or sampled. Recompute from unrounded intermediates. Render mathematical formulas with LaTeX; define each symbol, subscript and range before using it. Prefer a short piece of pseudocode beside the diagram when it makes the operation easier to follow.
+5. **Finish the chain.** Show what the output means in the original problem, what consumes it next, and what stops the process. If the algorithm can return several results, demonstrate how many this case returns and why. If the output is one result, show the rule that selected it. Do not imply guarantees the method does not provide.
+
+## Apply extra detail where it changes the conclusion
+
+- **Published or implemented methods:** verify crucial behavior against the primary paper or implementation, especially defaults, selection rules and returned values. Put sources in speaker notes; visibly distinguish established behavior, invented teaching numbers and proposed changes. Identify an unresolved detail as unknown.
+- **Learned methods:** separate training from use on a new input. Show one example of how a target is built, what supplies positive and negative examples, what is unavailable at inference, and what a predicted value feeds next. If a model chooses among changing candidates, distinguish fixed weights from variable outputs and show how the chosen index retrieves an object. Explain cost using the dimension or loop that actually grows.
+- **Proposals:** show what already works, what is reused, what must be added, and which failure each addition addresses. Compare a simpler complete baseline with the optional component on the same case. State what observation or test would justify the added complexity.
+- **Qualitative subjects:** use an observable before/after, branching decision or sequence of events. Never invent a probability, formula or “score” just to make a deck look technical.
+
+## Review as a first-time reader
+
+Choose the background and palette from the current project's preferences or requested template. Use readable type, precise alignment and generous space. Keep titles concrete. Cut detached fragments, slogan footers, gratuitous dates and captions that repeat the drawing. Split a crowded slide at the first hidden operation instead of shrinking it. Give comparable cases the same visual scale; use proportional diagrams or explicitly mark schematics as not to scale.
+
+Click through the rendered deck and ask: **Where did this value come from? What exactly changed here? Could I reproduce the next result?** Repair the first missing link with an example, not another overview. Check calculations, labels, legends, arrows, numbering and text fit. For revisions, treat follow-up questions as evidence of a specific missing step: fix the slide where the reader first needed the answer and propagate any changed values or assumptions downstream. Preserve material that already works.

@@ -1,0 +1,4 @@
+interface:
+  display_name: "Research Source Audit"
+  short_description: "Resolve paper, data and implementation discrepancies"
+  default_prompt: "Use $research-source-audit to establish what the reference work actually specifies and releases."

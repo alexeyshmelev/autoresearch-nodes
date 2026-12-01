@@ -1,0 +1,4 @@
+interface:
+  display_name: "Reliable Research Queues"
+  short_description: "Run recoverable experiments with useful progress"
+  default_prompt: "Use $research-reliable-queues to operate the authorized campaign and diagnose missing progress."

@@ -1,0 +1,1 @@
+"""Local Autoresearch application."""

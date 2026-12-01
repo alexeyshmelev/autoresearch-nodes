@@ -1,0 +1,4 @@
+interface:
+  display_name: "Fair Research Benchmarks"
+  short_description: "Design defensible comparisons on shared evidence"
+  default_prompt: "Use $research-fair-benchmarks to prepare a fair comparison with explicit inputs, splits and metrics."

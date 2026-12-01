@@ -1,0 +1,62 @@
+const paths = {
+  'edit': '<path d="m4 16-1 5 5-1L21 7l-4-4ZM14 6l4 4"/>',
+  'copy': '<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M16 8V3H3v13h5"/>',
+  'plus': '<path d="M12 5v14M5 12h14"/>',
+  'minus': '<path d="M5 12h14"/>',
+  'x': '<path d="m6 6 12 12M6 18 18 6"/>',
+  'chevron-down': '<path d="m7 10 5 5 5-5"/>',
+  'chevron-right': '<path d="m9 6 6 6-6 6"/>',
+  'chevron-left': '<path d="m15 6-6 6 6 6"/>',
+  'search': '<circle cx="10.7" cy="10.7" r="6.7"/><path d="m16 16 4 4"/>',
+  'settings': '<path d="m9.5 3-.6 2.2-1.8 1L5 5.6 2.7 9.4l1.6 1.6v2l-1.6 1.6L5 18.4l2.1-.6 1.8 1 .6 2.2h5l.6-2.2 1.8-1 2.1.6 2.3-3.8-1.6-1.6v-2l1.6-1.6L19 5.6l-2.1.6-1.8-1L14.5 3Z"/><circle cx="12" cy="12" r="3"/>',
+  'activity': '<path d="M3 12h4l3-8 4 16 3-8h4"/>',
+  'layers': '<path d="m12 3 10 6-10 6L2 9Z"/><path d="m3 13 9 5 9-5M3 17l9 5 9-5"/>',
+  'home': '<path d="m3 10 9-7 9 7M5 9v12h5v-7h4v7h5V9"/>',
+  'maximize': '<path d="M9 3H3v6m12-6h6v6M3 15v6h6m12-6v6h-6"/>',
+  'history': '<path d="M3 11a9 9 0 1 1 2.7 7M3 4v7h7M12 7v5l3 2"/>',
+  'help': '<circle cx="12" cy="12" r="9"/><path d="M9.3 8.5a2.8 2.8 0 0 1 5.4 1c0 2-2.7 2-2.7 4M12 17h.01"/>',
+  'message': '<path d="M21 11a8 8 0 0 1-8 8H7l-5 3 2-6a8 8 0 1 1 17-5Z"/><path d="M8 10h8M8 14h5"/>',
+  'thumb-up': '<path d="M7 21V10l5-7c2 0 3 1.5 2.4 3.5L13.5 10H19c1.4 0 2.4 1.3 2.1 2.7l-1.4 6.5A2.2 2.2 0 0 1 17.5 21H7Zm0 0H3V10h4"/>',
+  'thumb-down': '<path d="M7 21V10l5-7c2 0 3 1.5 2.4 3.5L13.5 10H19c1.4 0 2.4 1.3 2.1 2.7l-1.4 6.5A2.2 2.2 0 0 1 17.5 21H7Zm0 0H3V10h4" transform="translate(24 24) rotate(180)"/>',
+  'server': '<rect x="3" y="3" width="18" height="7" rx="2"/><rect x="3" y="14" width="18" height="7" rx="2"/><path d="M7 6.5h.01M7 17.5h.01M16 6.5h2M16 17.5h2"/>',
+  'play': '<path d="m8 4 12 8-12 8Z"/>',
+  'pause': '<path d="M8 5v14M16 5v14"/>',
+  'rotate': '<path d="M3 10a9 9 0 1 1 2 8M3 4v6h6"/>',
+  'experiment': '<path d="M9 3h6M10 3v6L4 19a1.4 1.4 0 0 0 1.2 2h13.6a1.4 1.4 0 0 0 1.2-2L14 9V3M7 15h10"/>',
+  'note': '<path d="M13 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-8M8 16l1-4L19 2l3 3-10 10Z"/>',
+  'data': '<ellipse cx="12" cy="5" rx="9" ry="3"/><path d="M3 5v7c0 4 18 4 18 0V5M3 12v7c0 4 18 4 18 0v-7"/>',
+  'reference': '<path d="M3 4h6a3 3 0 0 1 3 3v15a4 4 0 0 0-4-3H3ZM21 4h-6a3 3 0 0 0-3 3v15a4 4 0 0 1 4-3h5Z"/>',
+  'file': '<path d="M14 2H5a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V9ZM14 2v7h7M7 14h10M7 18h7"/>',
+  'overview': '<path d="m12 2 3 7 7 3-7 3-3 7-3-7-7-3 7-3Z"/>',
+  'spark': '<path d="m12 2 2.7 7.3L22 12l-7.3 2.7L12 22l-2.7-7.3L2 12l7.3-2.7Z"/>',
+  'folder': '<path d="M3 7V5a2 2 0 0 1 2-2h5l2 3h7a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/>',
+  'link': '<path d="m10 13 4-4M9 16l-2 2a4 4 0 0 1-6-6l5-5a4 4 0 0 1 6 0m0 10a4 4 0 0 0 6 0l5-5a4 4 0 0 0-6-6l-2 2" transform="translate(1 0) scale(.92)"/>',
+  'unlink': '<path d="m9 15-2 2a4 4 0 0 1-6-6l3-3m7-1 2-2a4 4 0 0 1 6 6l-2 2M2 2l20 20"/>',
+  'check': '<path d="m5 12 4 4L19 6"/>',
+  'checks': '<path d="m1 12 4 4L15 6m-4 8 2 2L23 6"/>',
+  'circle-check': '<circle cx="12" cy="12" r="9"/><path d="m7 12 3 3 7-7"/>',
+  'clock': '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  'external': '<path d="M14 3h7v7m0-7L10 14M10 3H5a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2v-5"/>',
+  'upload': '<path d="M12 16V3m-5 5 5-5 5 5M3 15v5a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-5"/>',
+  'download': '<path d="M12 3v13m-5-5 5 5 5-5M3 16v4a1 1 0 0 0 1 1h16a1 1 0 0 0 1-1v-4"/>',
+  'image': '<rect x="3" y="3" width="18" height="18" rx="2"/><circle cx="8" cy="8" r="2"/><path d="m21 15-6-6L3 21"/>',
+  'more': '<circle cx="5" cy="12" r="1"/><circle cx="12" cy="12" r="1"/><circle cx="19" cy="12" r="1"/>',
+  'trash': '<path d="M3 6h18M9 6V3h6v3M5 6l1 15h12l1-15M10 10v7M14 10v7"/>',
+  'arrow-right': '<path d="M4 12h16m-6-6 6 6-6 6"/>',
+  'arrow-up-right': '<path d="M6 18 18 6M6 6h12v12"/>',
+  'grip': '<path d="M9 5h.01M15 5h.01M9 12h.01M15 12h.01M9 19h.01M15 19h.01" stroke-width="3"/>',
+  'cpu': '<rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/><path d="M9 1v4m6-4v4M9 19v4m6-4v4M1 9h4m-4 6h4m14-6h4m-4 6h4"/>',
+  'warning': '<path d="m12 3 10 18H2Z"/><path d="M12 9v5m0 3h.01"/>',
+  'eye': '<path d="M1 12s4-7 11-7 11 7 11 7-4 7-11 7S1 12 1 12Z"/><circle cx="12" cy="12" r="3"/>',
+  'globe': '<circle cx="12" cy="12" r="9"/><ellipse cx="12" cy="12" rx="4" ry="9"/><path d="M3 12h18"/>',
+  'keyboard': '<rect x="2" y="5" width="20" height="14" rx="2"/><path d="M6 9h.01M10 9h.01M14 9h.01M18 9h.01M6 12h.01M10 12h.01M14 12h.01M18 12h.01M7 16h10"/>',
+};
+export function icon(name, className = '') {
+  return `<svg class="icon ${className}" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.65" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${paths[name] || paths.note}</svg>`;
+}
+export function hydrateIcons(root = document) {
+  root.querySelectorAll('[data-icon]').forEach(element => {
+    element.innerHTML = icon(element.dataset.icon);
+    element.removeAttribute('data-icon');
+  });
+}
